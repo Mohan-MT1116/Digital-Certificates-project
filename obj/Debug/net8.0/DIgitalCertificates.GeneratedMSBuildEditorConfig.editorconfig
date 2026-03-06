@@ -1,0 +1,173 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = DIgitalCertificates
+build_property.RootNamespace = DIgitalCertificates
+build_property.ProjectDir = d:\studentsbackup2025\Training\newprojects_for_8sem\DIgitalCertificates\DIgitalCertificates\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = d:\studentsbackup2025\Training\newprojects_for_8sem\DIgitalCertificates\DIgitalCertificates
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Admin/Views/AdminDashboard/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQWRtaW5EYXNoYm9hcmRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Admin/Views/Admin/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQWRtaW5cRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Admin/Views/Admin/PendingUsers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcQWRtaW5cUGVuZGluZ1VzZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Admin/Views/Requests/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcUmVxdWVzdHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Admin/Views/Templates/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVGVtcGxhdGVzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Admin/Views/Templates/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcVGVtcGxhdGVzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Admin/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5cVmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/Account/AccessDenied.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxBY2Nlc3NEZW5pZWQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/Account/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxfVmlld0ltcG9ydHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Identity/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/User/Views/Certificate/MyRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlclxWaWV3c1xDZXJ0aWZpY2F0ZVxNeVJlcXVlc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/User/Views/Certificate/Preview.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlclxWaWV3c1xDZXJ0aWZpY2F0ZVxQcmV2aWV3LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/User/Views/Certificate/Templates.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlclxWaWV3c1xDZXJ0aWZpY2F0ZVxUZW1wbGF0ZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/User/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlclxWaWV3c1xIb21lXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/User/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlclxWaWV3c1xIb21lXFByaXZhY3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/User/Views/UserDashboard/User.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVXNlclxWaWV3c1xVc2VyRGFzaGJvYXJkXFVzZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Verification/Views/Verification/Invalid.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVmVyaWZpY2F0aW9uXFZpZXdzXFZlcmlmaWNhdGlvblxJbnZhbGlkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Areas/Verification/Views/Verification/Valid.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcVmVyaWZpY2F0aW9uXFZpZXdzXFZlcmlmaWNhdGlvblxWYWxpZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_AdminSidebar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pblNpZGViYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_AdminSideLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BZG1pblNpZGVMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_AuthLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9BdXRoTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_HomeLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Ib21lTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_IdentityLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9JZGVudGl0eUxheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_LoginPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_Navbar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9OYXZiYXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_PublicLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9QdWJsaWNMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[d:/studentsbackup2025/Training/newprojects_for_8sem/DIgitalCertificates/DIgitalCertificates/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-f4xr8b4gew

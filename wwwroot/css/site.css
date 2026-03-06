@@ -1,0 +1,195 @@
+﻿/* ===============================
+   GLOBAL BASE
+================================ */
+html {
+    font-size: 14px;
+    height: 100%;
+}
+
+@media (min-width: 768px) {
+    html {
+        font-size: 16px;
+    }
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    overflow: hidden; /* ⬅️ important */
+}
+
+/* Bootstrap focus fix */
+.btn:focus,
+.btn:active:focus,
+.btn-link.nav-link:focus,
+.form-control:focus,
+.form-check-input:focus {
+    box-shadow: 0 0 0 0.1rem #fff, 0 0 0 0.25rem #258cfb;
+    outline: none;
+}
+
+/* ===============================
+   PUBLIC LAYOUT (HEADER / BODY / FOOTER)
+================================ */
+.public-layout {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+    /* HEADER */
+    .public-layout header {
+        flex-shrink: 0;
+    }
+
+/* BODY */
+.public-content {
+    flex: 1;
+    overflow-y: auto;
+    background-color: #f8f9fa;
+    padding-top: 72px; /* navbar height */
+    padding-bottom: 44px; /* footer height */
+}
+
+/* FOOTER */
+.public-footer {
+    height: 44px;
+    line-height: 44px;
+    background: #f8f9fa;
+    border-top: 1px solid #e5e5e5;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+/* ===============================
+   NAVBAR
+================================ */
+.navbar {
+    z-index: 1050;
+}
+
+/* ===============================
+   SECTION STYLING (GLOBAL)
+================================ */
+.section {
+    padding: 4rem 0;
+}
+
+    .section h2 {
+        font-weight: 700;
+        margin-bottom: 3rem;
+        color: #212529;
+    }
+
+/* ===============================
+   HERO SECTION
+================================ */
+.hero {
+    background: linear-gradient(135deg, #0d6efd, #6610f2);
+    color: #fff;
+    border-radius: 1rem;
+    padding: 3rem;
+    animation: fadeSlide 0.8s ease-out;
+}
+
+/* Hero animation */
+@keyframes fadeSlide {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Floating certificate icon */
+.certificate-icon {
+    font-size: 6rem;
+    opacity: 0.15;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+/* ===============================
+   FEATURE CARDS
+================================ */
+.feature-card {
+    height: 100%;
+    background: linear-gradient(180deg, #ffffff, #f6f8ff);
+    border-radius: 1.25rem;
+    padding: 2.5rem 2rem;
+    transition: all 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+    .feature-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg, #0d6efd, #6610f2);
+        opacity: 0;
+        transition: opacity 0.35s ease;
+    }
+
+    .feature-card:hover::after {
+        opacity: 0.06;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 1.5rem 3rem rgba(0,0,0,.15);
+    }
+
+    .feature-card h5 {
+        font-weight: 700;
+        margin-top: 0.75rem;
+    }
+
+
+/* ===============================
+   HOW IT WORKS
+================================ */
+.how-it-works {
+    background: #ffffff;
+}
+
+.step-icon {
+    font-size: 2.7rem;
+    color: #0d6efd;
+    margin-bottom: 1rem;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+.row.text-center .col-6:hover .step-icon {
+    transform: scale(1.15);
+}
+
+.row.text-center h6 {
+    font-weight: 700;
+}
+.how-it-works p {
+    color: #6c757d;
+    font-size: 0.95rem;
+}
+.row.text-center > h2 {
+    font-weight: 800;
+    font-size: 2.1rem;
+    margin-bottom: 3rem;
+}
+.card.bg-light {
+    background: linear-gradient(135deg, #f8f9fa, #eef1ff) !important;
+}

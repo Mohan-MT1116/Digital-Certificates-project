@@ -1,0 +1,97 @@
+﻿@model IEnumerable<DigitalCertificates.Models.CertificateTemplate>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a href="/Admin/Templates/Create" class="btn btn-primary">
+        Upload New Template
+    </a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.TemplateName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Description)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.BackgroundImagePath)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FontName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FontSize)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TextPositionX)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TextPositionY)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.IsActive)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.QrPositionX)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.QrPositionY)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.QrSize)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.TemplateName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Description)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.BackgroundImagePath)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FontName)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.FontSize)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TextPositionX)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.TextPositionY)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.IsActive)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.QrPositionX)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.QrPositionY)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.QrSize)
+            </td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

@@ -1,0 +1,28 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="row">
+
+    <div class="col-md-4">
+        <div class="card bg-warning text-white p-3">
+            <h4>Pending Users</h4>
+            <h2>@ViewBag.PendingUsers</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card bg-info text-white p-3">
+            <h4>Pending Requests</h4>
+            <h2>@ViewBag.PendingRequests</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card bg-success text-white p-3">
+            <h4>Approved Requests</h4>
+            <h2>@ViewBag.ApprovedRequests</h2>
+        </div>
+    </div>
+
+</div>

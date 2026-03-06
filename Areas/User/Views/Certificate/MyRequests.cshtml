@@ -1,0 +1,72 @@
+@model IEnumerable<DigitalCertificates.Models.CertificateRequest>
+
+@{
+    ViewData["Title"] = "My Certificate Requests";
+    Layout = "_Layout";
+}
+
+<h2 class="mb-4">My Certificate Requests</h2>
+
+@if (Model.Any(r => r.Status == "Approved"))
+{
+    <div class="mb-3">
+        <a asp-area="User"
+           asp-controller="Certificate"
+           asp-action="DownloadAll"
+           class="btn btn-primary btn-sm">
+            Download All Approved (ZIP)
+        </a>
+    </div>
+}
+
+<table class="table table-bordered table-striped">
+    <thead class="table-dark">
+        <tr>
+            <th>Template</th>
+            <th>Status</th>
+            <th>Requested Date</th>
+            <th>Download</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var request in Model)
+        {
+            <tr>
+                <td>@request.CertificateTemplate?.TemplateName</td>
+                <td>
+                    @if (request.Status == "Approved")
+                    {
+                        <span class="badge bg-success">Approved</span>
+                    }
+                    else if (request.Status == "Rejected")
+                    {
+                        <span class="badge bg-danger">Rejected</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-warning text-dark">Pending</span>
+                    }
+                </td>
+                <td>@request.RequestedDate.ToString("dd-MM-yyyy")</td>
+                <td>
+                    @if (request.Status == "Approved")
+                    {
+                        <a asp-area="User"
+                           asp-controller="Certificate"
+                           asp-action="Download"
+                           asp-route-id="@request.Id"
+                           class="btn btn-success btn-sm">
+                            Download
+                        </a>
+                    }
+                    else
+                    {
+                        <button class="btn btn-secondary btn-sm" disabled>
+                            Not Available
+                        </button>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

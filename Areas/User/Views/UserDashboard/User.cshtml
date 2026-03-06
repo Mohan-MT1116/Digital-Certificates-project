@@ -1,0 +1,201 @@
+﻿@model DigitalCertificates.Models.ViewModels.UserDashboardVM
+
+@{
+    ViewData["Title"] = "User Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container-fluid mt-4">
+
+    <!-- Welcome -->
+    <h4 class="mb-4">
+        Welcome, @Model.UserName 👋
+    </h4>
+
+    <!-- Dashboard Cards -->
+    <div class="row g-3 mb-4">
+
+        <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
+            <div class="card text-white bg-info shadow h-100">
+                <div class="card-body">
+                    <h6>Total Requests</h6>
+                    <h3>@Model.TotalRequests</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
+            <div class="card text-dark bg-warning shadow h-100">
+                <div class="card-body">
+                    <h6>Pending</h6>
+                    <h3>@Model.PendingRequests</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
+            <div class="card text-white bg-success shadow h-100">
+                <div class="card-body">
+                    <h6>Approved</h6>
+                    <h3>@Model.ApprovedRequests</h3>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-6 col-md-6 col-sm-12">
+            <div class="card text-white bg-danger shadow h-100">
+                <div class="card-body">
+                    <h6>Rejected</h6>
+                    <h3>@Model.RejectedRequests</h3>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Profile + Status -->
+    <div class="row g-3 mb-4">
+
+        <!-- Profile Completion -->
+        <div class="col-lg-6 col-md-12">
+            <div class="card shadow h-100">
+                <div class="card-header fw-bold">
+                    Profile Completion
+                </div>
+
+                <div class="card-body">
+
+                    <div class="progress" style="height:25px;">
+                        <div class="progress-bar bg-primary progress-bar-striped progress-bar-animated"
+                             role="progressbar"
+                             style="width:@Model.ProfileCompletionPercentage%"
+                             aria-valuenow="@Model.ProfileCompletionPercentage"
+                             aria-valuemin="0"
+                             aria-valuemax="100">
+
+                            @Model.ProfileCompletionPercentage%
+
+                        </div>
+                    </div>
+
+                    @if (Model.ProfileCompletionPercentage < 100)
+                    {
+                        <small class="text-danger mt-2 d-block">
+                            Complete your profile to reach 100%
+                        </small>
+                    }
+
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Status Overview -->
+        <div class="col-lg-6 col-md-12">
+            <div class="card shadow h-100">
+                <div class="card-header fw-bold">
+                    Request Status Overview
+                </div>
+
+                <div class="card-body">
+                    <p><b>Total:</b> @Model.TotalRequests</p>
+                    <p><b>Pending:</b> @Model.PendingRequests</p>
+                    <p><b>Approved:</b> @Model.ApprovedRequests</p>
+                    <p><b>Rejected:</b> @Model.RejectedRequests</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- Recent Requests -->
+    <div class="card shadow">
+        <div class="card-header fw-bold">
+            Recent Requests
+        </div>
+
+        <div class="card-body">
+
+            <div class="table-responsive">
+
+                <table id="requestTable" class="table table-bordered table-hover">
+
+                    <thead class="table-light">
+                        <tr>
+                            <th>Certificate</th>
+                            <th>Status</th>
+                            <th>Date</th>
+                            <th>Download</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        @if (Model.RecentRequests != null && Model.RecentRequests.Any())
+                        {
+                            foreach (var item in Model.RecentRequests)
+                            {
+                                <tr>
+
+                                    <td>@item.CertificateTemplate?.TemplateName</td>
+
+                                    <td>
+                                        @if (item.Status == "Approved")
+                                        {
+                                            <span class="badge bg-success">Approved</span>
+                                        }
+                                        else if (item.Status == "Rejected")
+                                        {
+                                            <span class="badge bg-danger">Rejected</span>
+                                        }
+                                        else
+                                        {
+                                            <span class="badge bg-warning text-dark">Pending</span>
+                                        }
+                                    </td>
+
+                                    <td>@item.RequestedDate.ToShortDateString()</td>
+
+                                    <td>
+                                        @if (item.Status == "Approved")
+                                        {
+                                            <a asp-area="User"
+                                               asp-controller="Certificate"
+                                               asp-action="Download"
+                                               asp-route-id="@item.Id"
+                                               class="btn btn-sm btn-primary">
+                                                Download PDF
+                                            </a>
+                                        }
+                                        else
+                                        {
+                                            <span class="text-muted">Not Available</span>
+                                        }
+                                    </td>
+
+                                </tr>
+                            }
+                        }
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+    </div>
+
+
+</div>
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            $('#requestTable').DataTable({
+                pageLength: 5
+            });
+        });
+    </script>
+}

@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - Digital Certificates</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+      <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+
+<body class="min-vh-100">
+
+    <!-- TOP NAVBAR (FIXED) -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary px-4 fixed-top">
+        <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+            Digital Certificates
+        </a>
+
+      @*   <div class="ms-auto d-flex gap-2">
+            <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-outline-light">
+                <i class="bi bi-box-arrow-in-right"></i> Login
+            </a>
+
+            <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-light">
+                <i class="bi bi-person-plus"></i> Register
+            </a>
+        </div> *@
+        <div class="ms-auto d-flex gap-2">
+
+            @if (!User.Identity.IsAuthenticated)
+            {
+                <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-outline-light">
+                    <i class="bi bi-box-arrow-in-right"></i> Login
+                </a>
+
+                <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-light">
+                    <i class="bi bi-person-plus"></i> Register
+                </a>
+            }
+            else
+            {
+                @if (User.IsInRole("Admin"))
+                {
+                    <a asp-area="Admin" asp-controller="Dashboard" asp-action="Index"
+                       class="btn btn-light">
+                        <i class="bi bi-speedometer2"></i> Admin Dashboard
+                    </a>
+                }
+                else
+                {
+                    <a asp-area="User" asp-controller="Dashboard" asp-action="Index"
+                       class="btn btn-light">
+                        <i class="bi bi-speedometer2"></i> Dashboard
+                    </a>
+                }
+
+                <form asp-area="Identity" asp-page="/Account/Logout"
+                      method="post" class="d-inline">
+                    <button type="submit" class="btn btn-outline-light">
+                        <i class="bi bi-box-arrow-right"></i> Logout
+                    </button>
+                </form>
+            }
+
+        </div>
+
+    </nav>
+
+    <!-- SCROLLABLE MAIN CONTENT -->
+    <main class="content-scroll">
+        @RenderBody()
+    </main>
+
+    <!-- FOOTER (FIXED) -->
+    <footer class="bg-light text-center py-2 border-top app-footer fixed-bottom">
+        <small>
+            &copy; @DateTime.Now.Year Digital Certificates Platform |
+            <a asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </small>
+    </footer>
+
+</body>
+</html>

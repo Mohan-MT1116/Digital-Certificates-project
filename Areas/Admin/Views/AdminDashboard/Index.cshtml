@@ -1,0 +1,76 @@
+﻿@using DigitalCertificates.Models.ViewModels
+@model AdminDashboardVM
+
+@{
+    ViewData["Title"] = "Admin Dashboard";
+    Layout = "_AdminSideLayout";
+}
+<div class="d-flex w-100">
+
+    @await Html.PartialAsync("_AdminSidebar")
+
+    <main class="admin-content">
+
+       @*  <h2 class="fw-bold">Admin Dashboard</h2> *@
+        <div>
+            <h2 class="text-muted">
+                Overview & statistics  
+            </h2>
+         @*    <a asp-area="Admin"
+               asp-controller="Admin"
+               asp-action="PendingUsers"
+               class="btn btn-warning btn-sm float-end">
+                Pending User Approvals
+            </a> *@
+            <button type="button" onclick="location.href='@Url.Action("PendingUsers", "Admin", new { area = "Admin" })'" class="btn btn-warning">
+                Pending User Approvals
+            </button>
+        </div>
+        <!-- Chart Card -->
+        <div class="card shadow-sm border-0 mt-4">
+            <div class="card-body">
+                <h5 class="fw-bold mb-3">Requests Overview</h5>
+
+                <div class="chart-container">
+                    <canvas id="requestChart"></canvas>
+                </div>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+@section Scripts {
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Chart Initialization -->
+    <script>
+        const ctx = document.getElementById('requestChart');
+
+        new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Users', 'Total Requests', 'Pending'],
+                datasets: [{
+                    data: [
+                        @Model.TotalUsers,
+                        @Model.TotalRequests,
+                        @Model.PendingRequests
+                    ]
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                scales: {
+                    y: { beginAtZero: true }
+                }
+            }
+        });
+    </script>
+}

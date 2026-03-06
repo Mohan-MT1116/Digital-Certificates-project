@@ -1,0 +1,112 @@
+@model DigitalCertificates.Models.CertificateTemplate
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<h1>Create</h1>
+
+<h4>CertificateTemplate</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-area="Admin"
+              asp-controller="Templates"
+              asp-action="Create"
+              method="post"
+              enctype="multipart/form-data">
+
+            @Html.AntiForgeryToken()
+
+            <div class="form-group">
+                <label asp-for="TemplateName"></label>
+                <input asp-for="TemplateName" class="form-control" />
+            </div>
+
+            <div class="form-group mt-3">
+                <label>Background Images (you can select multiple)</label>
+                <input type="file" name="backgroundImages" class="form-control" multiple />
+            </div>
+
+            <button type="submit" class="btn btn-primary">Create</button>
+
+        </form>
+     @*    <form asp-area="Admin"
+              asp-controller="Templates"
+              asp-action="Create"
+              method="post"
+              enctype="multipart/form-data">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <div class="form-group">
+                <label asp-for="TemplateName" class="control-label"></label>
+                <input asp-for="TemplateName" class="form-control" />
+                <span asp-validation-for="TemplateName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <input asp-for="Description" class="form-control" />
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+          @*   <div class="form-group">
+                <label asp-for="BackgroundImagePath" class="control-label"></label>
+                <input asp-for="BackgroundImagePath" class="form-control" />
+                <span asp-validation-for="BackgroundImagePath" class="text-danger"></span>
+            </div> 
+            <div class="form-group">
+                <label>Background Image</label>
+                <input type="file" name="backgroundImage" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="FontName" class="control-label"></label>
+                <input asp-for="FontName" class="form-control" />
+                <span asp-validation-for="FontName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="FontSize" class="control-label"></label>
+                <input asp-for="FontSize" class="form-control" />
+                <span asp-validation-for="FontSize" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TextPositionX" class="control-label"></label>
+                <input asp-for="TextPositionX" class="form-control" />
+                <span asp-validation-for="TextPositionX" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TextPositionY" class="control-label"></label>
+                <input asp-for="TextPositionY" class="form-control" />
+                <span asp-validation-for="TextPositionY" class="text-danger"></span>
+            </div>
+            <div class="form-group form-check">
+                <label class="form-check-label">
+                    <input class="form-check-input" asp-for="IsActive" /> @Html.DisplayNameFor(model => model.IsActive)
+                </label>
+            </div>
+            <div class="form-group">
+                <label asp-for="QrPositionX" class="control-label"></label>
+                <input asp-for="QrPositionX" class="form-control" />
+                <span asp-validation-for="QrPositionX" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="QrPositionY" class="control-label"></label>
+                <input asp-for="QrPositionY" class="form-control" />
+                <span asp-validation-for="QrPositionY" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="QrSize" class="control-label"></label>
+                <input asp-for="QrSize" class="form-control" />
+                <span asp-validation-for="QrSize" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form> *@
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

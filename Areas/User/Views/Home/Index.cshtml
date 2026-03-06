@@ -1,0 +1,121 @@
+﻿@{
+    Layout = "_PublicLayout";
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container py-4">
+
+    <!-- HERO -->
+    <div class="hero mb-5">
+        <div class="row align-items-center">
+            <div class="col-md-8">
+                <h1 class="fw-bold mb-3">
+                    Digital Certificate Management Platform
+                </h1>
+                <p class="lead mb-4">
+                    Securely create, approve, and distribute digital certificates — individually or at scale.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-light btn-lg">
+                        Get Started
+                    </a>
+                    <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-outline-light btn-lg">
+                        Create Account
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-md-4 text-center d-none d-md-block">
+                <i class="bi bi-patch-check-fill certificate-icon"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- CORE FEATURES -->
+    <div class="row text-center mb-5">
+        <h2 class="fw-semibold mb-4">Core Features</h2>
+
+        <div class="col-md-4 mb-4">
+            <div class="card feature-card border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-layout-text-window fs-1 text-primary mb-3"></i>
+                    <h5>Certificate Templates</h5>
+                    <p class="text-muted">
+                        Create reusable templates for events, courses, and programs.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card feature-card border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-shield-lock fs-1 text-primary mb-3"></i>
+                    <h5>Admin Approval</h5>
+                    <p class="text-muted">
+                        Every certificate is issued only after admin verification.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card feature-card border-0 shadow-sm">
+                <div class="card-body">
+                    <i class="bi bi-download fs-1 text-primary mb-3"></i>
+                    <h5>Bulk Downloads</h5>
+                    <p class="text-muted">
+                        Generate and download certificates individually or in bulk.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <div class="row text-center mb-5">
+        <h2 class="fw-semibold mb-4">How It Works</h2>
+
+        <div class="col-6 col-md-3 mb-3">
+            <i class="bi bi-person-plus step-icon"></i>
+            <h6 class="fw-bold">Register</h6>
+            <p class="text-muted small">User signs up and submits details</p>
+        </div>
+
+        <div class="col-6 col-md-3 mb-3">
+            <i class="bi bi-file-earmark-text step-icon"></i>
+            <h6 class="fw-bold">Select Template</h6>
+            <p class="text-muted small">Choose certificate format</p>
+        </div>
+
+        <div class="col-6 col-md-3 mb-3">
+            <i class="bi bi-check-circle step-icon"></i>
+            <h6 class="fw-bold">Admin Approval</h6>
+            <p class="text-muted small">Admin reviews & approves</p>
+        </div>
+
+        <div class="col-6 col-md-3 mb-3">
+            <i class="bi bi-cloud-download step-icon"></i>
+            <h6 class="fw-bold">Download</h6>
+            <p class="text-muted small">Certificate ready to download</p>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <div class="row mb-4">
+        <div class="col text-center">
+            <div class="card border-0 shadow-sm bg-light">
+                <div class="card-body py-4">
+                    <h4 class="mb-2">Start Issuing Digital Certificates Today</h4>
+                    <p class="text-muted mb-3">
+                        Trusted, secure, and built for scale.
+                    </p>
+                    <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-success btn-lg">
+                        Register Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

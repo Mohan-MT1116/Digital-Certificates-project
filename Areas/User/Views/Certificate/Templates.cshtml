@@ -1,0 +1,45 @@
+﻿@model IEnumerable<DigitalCertificates.Models.CertificateTemplate>
+
+@{
+    ViewData["Title"] = "Certificate Templates";
+    Layout = "_Layout";
+}
+
+<h3>Available Certificate Templates</h3>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Template Name</th>
+            <th>Description</th>
+            <th>Preview</th>   <!-- NEW COLUMN -->
+            <th>Action</th>
+        </tr>
+           </thead>
+    <tbody>
+        @foreach (var template in Model)
+        {
+            <tr>
+                <td>@template.TemplateName</td>
+                <td>@template.Description</td>
+
+                <!-- NEW PREVIEW BUTTON -->
+                <td>
+                    <a asp-action="Preview"
+                       asp-route-id="@template.Id"
+                       class="btn btn-info btn-sm">
+                        View
+                    </a>
+                </td>
+
+                <td>
+                    <a asp-action="RequestCertificate"
+                       asp-route-id="@template.Id"
+                       class="btn btn-primary btn-sm">
+                        Request Certificate
+                    </a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

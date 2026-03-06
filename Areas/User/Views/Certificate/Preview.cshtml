@@ -1,0 +1,19 @@
+﻿@model DigitalCertificates.Models.CertificateTemplate
+
+<h3>Certificate Template Preview</h3>
+
+<div class="border p-4 text-center">
+    <h2>@Model.TemplateName</h2>
+    <p>@Model.Description</p>
+
+    <!-- Example Preview Design -->
+    <div style="border:5px solid #333; padding:30px; margin-top:20px;">
+        <h1>Certificate of Completion</h1>
+        <p>This is to certify that</p>
+        <h3>Student Name</h3>
+        <p>has successfully completed the course.</p>
+    </div>
+</div>
+
+<br />
+<a asp-action="Index" class="btn btn-secondary">Back</a>
